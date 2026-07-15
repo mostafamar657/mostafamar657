@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi there! I'm Mostafa 👋
 
-<!--
-**mostafamar657/mostafamar657** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **Robotics, Mechatronics, Flight Dynamics & Control Systems Engineer** specializing in Nonlinear Control (NLADRC), Computer Vision, Embedded Systems, and UAV/UGV Design. My mission is bridging advanced control theory with cost-effective hardware.
 
-Here are some ideas to get you started:
+### 🛠 Technical Interests
+- **Control Theory:** Nonlinear Control (NLADRC), Adaptive Control, Stability Analysis.
+- **Mechatronics & Robotics:** UAV/UGV System Design, Integrated Mechatronic Systems, Actuation.
+- **Flight Dynamics & Aerodynamics:** Propeller CFD Analysis, Vehicle Stability & Performance.
+- **Vision & Perception:** Computer Vision, Image Processing for Robotics.
+- **Embedded Systems:** STM32, Firmware Development (PX4), Real-time Optimization.
+- **Optimization:** Bridging the gap between complex mathematical theory and efficient, low-cost hardware execution.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+🚀 Check out my [Control Theory Lab](https://github.com/mostafamar657/control-theory-lab) to see my technical projects. 
+
+*Feel free to reach out for collaborations on robotics, embedded control, or UAV system design!*
